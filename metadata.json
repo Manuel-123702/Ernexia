@@ -1,0 +1,6 @@
+{
+  "name": "ERNEXIA - Cameroon Business & Product Discovery Network",
+  "description": "Discover businesses, products, and services across Douala and Cameroon. Connect directly with verified sellers via WhatsApp and phone.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
