@@ -1,0 +1,770 @@
+ERNEXIA
+DISCOVER. CONNECT. GROW.
+CAMEROON’S BUSINESS & PRODUCT DISCOVERY NETWORK
+DOCUMENT PROJECT DETAILS
+Document Software Requirements Specification (SRS)
+Version 1.0
+Product ERNEXIA
+Initial market Douala, Cameroon
+Expansion scope All 10 regions of Cameroon
+Currency / language XAF (FCFA) / English
+Application Responsive web application and installable PWA
+Status Development baseline
+Prepared as an implementation specification for the development team and AI coding agents.
+ERNEXIA | Software Requirements Specification v1.0 Page 2
+DOCUMENT CONTROL
+Item Description
+Purpose Define the functional, non-functional, technical, security and
+acceptance requirements for ERNEXIA.
+Audience Product owner, software developers, UI/UX designers, QA engineers,
+administrators and AI coding agents.
+Primary rule ERNEXIA is a discovery and direct-contact platform, not an in-platform
+product checkout marketplace.
+Change management Changes to scope, workflows, permissions or data structures must be
+recorded and reviewed.
+Confirmed product decisions
+• A seller account may own and manage multiple businesses.
+• Businesses may list both physical products and services.
+• Public visitors can browse and search without creating an account.
+• Listings support exact XAF prices and “Price on request”.
+• Sellers may publish listings immediately; newly published listings are flagged for subsequent moderation.
+• Sellers configure delivery coverage and arrangements; ERNEXIA does not operate the delivery service.
+• The initial launch focuses on Douala, while the data model supports nationwide expansion.
+• Customer accounts are optional and unlock favorites, following, reviews and other account features.
+• The visual direction is bright, premium, image-rich and corporate. White surfaces are permitted, but dark backgrounds must not
+dominate.
+1. PROJECT OVERVIEW
+1.1 Introduction
+ERNEXIA is a digital business, product and service discovery network for Cameroon. It enables retailers, physical shops,
+online businesses and service providers to create business profiles, publish listings and promote their offerings. Customers
+use the platform to discover offerings, compare available information, locate businesses and contact sellers directly.
+ERNEXIA does not provide a shopping cart, product checkout or customer-to-seller product payment processing in the initial
+release. Product purchases and agreements are completed directly between customers and sellers.
+1.2 Vision
+Become a trusted digital network that makes it easier for people in Cameroon to find products, services and businesses while
+helping businesses become more visible and accessible.
+1.3 Core value proposition
+PRODUCT / SERVICE + BUSINESS + LOCATION = DISCOVERY AND DIRECT CONNECTION
+1.4 Objectives
+• Give businesses an accessible online presence without requiring them to build a website.
+• Help customers discover products, services and businesses.
+• Make location-based business discovery practical and useful.
+• Enable direct contact through WhatsApp, telephone and external links.
+• Support physical, online-only, service-provider and hybrid businesses.
+• Provide free standard listings and monetise optional promotional visibility.
+ERNEXIA | Software Requirements Specification v1.0 Page 3
+• Build a scalable platform for Douala first and all Cameroon thereafter.
+2. SCOPE AND PRODUCT BOUNDARIES
+2.1 In scope
+• Public business, product and service discovery.
+• Seller registration, onboarding and multi-business management.
+• Business profiles, branches and geographical information.
+• Product and service listing management.
+• Search, filtering, sorting and map/list discovery.
+• Direct contact links and contact-event analytics.
+• Optional customer accounts, favorites, following, reviews and reports.
+• Advertising packages, campaigns and manual advertising-payment verification.
+• Administrative moderation, management, analytics and audit trails.
+• Responsive website, PWA support, SEO, security and performance.
+2.2 Out of scope for initial release
+• In-platform shopping cart and product checkout.
+• Collection or escrow of customer product-purchase payments.
+• ERNEXIA-operated delivery fleet or logistics management.
+• Mandatory customer registration for browsing.
+• Complex service appointment booking or paid reservations.
+• Automatic seller verification without review.
+• Native iOS and Android applications; the initial mobile experience is a responsive website and PWA.
+2.3 Important distinction
+Advertising payments are paid to ERNEXIA and are subject to verification. Product and service purchase payments are
+arranged directly between customers and sellers. These two financial flows must never be mixed.
+ERNEXIA | Software Requirements Specification v1.0 Page 4
+3. USERS, ROLES AND PERMISSIONS
+Role Core capabilities
+Visitor Browse, search, filter, view public profiles/listings, use contact links,
+share pages.
+Customer Visitor capabilities plus profile, favorites, follows, eligible reviews,
+reports, notifications and saved searches.
+Seller Manage own seller account, multiple businesses, locations, products,
+services, delivery details, campaigns and analytics.
+Super Administrator Full system control, administrator management, permissions, settings
+and audit access.
+Administrator General platform operations and management of users, businesses,
+listings, content and settings within assigned permissions.
+Seller Manager Seller onboarding, verification review, seller restrictions and
+business-related support.
+Content Moderator Review listings, reviews and reports; request corrections, restrict or
+remove content.
+Advertising Manager Manage advertising placements, campaign review, scheduling and
+performance.
+Finance Manager Verify advertising payments, manage financial records and
+advertising-payment reports.
+Support Agent Handle customer and seller support cases and escalate issues.
+3.1 Authorization requirements
+• Enforce access control on the server for every protected action.
+• A seller may only manage businesses for which they are the owner or an explicitly authorized manager.
+• A seller must not access another seller’s private data, payment records or verification documents.
+• Use least-privilege permissions for administrative roles.
+• Require multi-factor authentication for privileged administrative accounts.
+• Record sensitive administrative actions in an audit log.
+• Do not rely on hiding frontend navigation as an authorization mechanism.
+3.2 Multi-business ownership
+One seller identity may own multiple independent business profiles. Each business has its own listings, contact details,
+locations, verification status, delivery arrangements and analytics. The seller dashboard must provide a clear business
+switcher and prevent data from one business being accidentally assigned to another.
+4. FUNCTIONAL REQUIREMENTS
+4.1 Public homepage
+The homepage must communicate the purpose of ERNEXIA immediately and provide a prominent search experience.
+• Responsive navigation with discovery, categories, businesses, services, locations, advertise and account entry points.
+• Image-led hero section with search for products, services or businesses.
+• Popular categories and service categories.
+• Featured products and featured businesses.
+• Recently added listings and location-relevant discovery.
+ERNEXIA | Software Requirements Specification v1.0 Page 5
+• Promotional banners and seller-registration calls to action.
+• Explanation of how ERNEXIA works and why businesses should join.
+• Footer with contact, help, privacy, terms and social links.
+Homepage sections, featured content and banners must be managed from the database/admin interface. Do not hardcode live
+business or listing content.
+4.2 Search and discovery
+Search is a core platform capability. It must search products, services, business names, brands, categories and locations.
+• Case-insensitive and partial-text matching.
+• Autocomplete and useful search suggestions.
+• Relevant result ranking and empty-state suggestions.
+• Filters for category, subcategory, brand, price, city, region, division, subdivision, neighborhood, business type, condition,
+availability, delivery and verification status.
+• Sorting by relevance, newest, recently updated, lowest price, highest price, views and rating where meaningful.
+• Pagination or controlled infinite loading.
+• Saved and recent searches for registered users where enabled.
+• Clear visual labelling of sponsored placements.
+Sponsored listings must not be deceptively presented as organic results. Ranking should consider query relevance, location,
+listing quality, freshness and availability. Paid placement must be clearly disclosed.
+4.3 Product listings
+A product record must support the following information:
+• Name, slug, description, main image and additional images.
+• Category, subcategory, brand, model and optional seller SKU/reference.
+• Price type: exact price or Price on Request.
+• Exact price stored as a precise decimal amount with currency XAF.
+• Condition: new, used, refurbished or an administrator-configured value.
+• Availability: available, temporarily unavailable, out of stock or discontinued.
+• Optional stock information and product specifications.
+• Associated business and optional associated branch/location.
+• Delivery options, publication date and last-updated date.
+• Publication status and moderation status as separate fields.
+4.3.1 Price rules
+When price type is exact, a valid non-negative XAF amount is required. When price type is Price on Request, the amount may
+be null and the public listing must display the request-based price label. Do not force sellers to enter a fabricated price.
+4.3.2 Publication and moderation
+Sellers may publish a product immediately. On publication, the listing becomes publicly eligible subject to automated safety
+checks and platform policy. It must be flagged as Pending Review for subsequent moderation. Publication status and
+moderation status must remain separate. A serious policy or safety trigger may temporarily restrict visibility while a moderator
+reviews the listing.
+Publication status Meaning
+Draft Not publicly visible.
+Published Publicly available unless restricted by moderation or policy.
+ERNEXIA | Software Requirements Specification v1.0 Page 6
+Publication status Meaning
+Archived No longer actively offered; retained according to retention rules.
+Removed Removed from public access following an authorized action.
+Moderation status Meaning
+Pending review Published or submitted content awaits moderator review.
+Approved Reviewed and accepted.
+Flagged Requires investigation or correction.
+Changes requested Seller must update the listing.
+Restricted Temporarily or permanently hidden from public discovery.
+Rejected Not accepted for publication or continued display.
+4.4 Service listings
+Businesses may list services as well as physical products. Service records support title, slug, description, images, category,
+associated business, service coverage areas, optional starting price, exact-price or Price-on-Request pricing, availability,
+contact instructions and service arrangements. Services must be searchable alongside products and must also have a
+dedicated discovery experience. Complex booking and payment workflows are not required in the initial release.
+4.5 Business profiles
+Each business has a public profile containing its name, slug, logo, cover image, description, business type, categories, contact
+information, WhatsApp number, optional email and website, social links, verification status, locations, opening hours, products,
+services, reviews and last-updated information.
+• Supported types: physical shop, online-only business, service provider and hybrid business.
+• Online-only businesses must not be forced to supply physical coordinates.
+• A business may have multiple branches.
+• A seller can own or manage multiple business profiles.
+• Business verification status must be visible and must not imply verification where none has occurred.
+4.6 Business locations and Cameroon geography
+The platform must support all 10 regions of Cameroon and a hierarchical location model including region, division, subdivision,
+city/town, neighborhood and address. The exact administrative data must be editable by authorized administrators.
+• Each physical branch may store a branch name, address, telephone, opening hours, status and latitude/longitude.
+• A business may designate a primary branch and additional branches.
+• Online-only businesses may have no physical branch.
+• Location records must support future nationwide growth; Douala must not be hardcoded as the only supported city.
+• Allow manual location selection when device geolocation is unavailable or declined.
+4.7 Maps and nearby discovery
+• Provide a map/list view toggle.
+• Display physical business markers and open a business summary when selected.
+• Support location filters and category filters.
+• Support nearby discovery when a customer voluntarily shares device location.
+• Provide directions through the configured map provider where available.
+• Use marker clustering where appropriate for dense areas.
+ERNEXIA | Software Requirements Specification v1.0 Page 7
+• Keep map provider integration abstract enough to allow provider substitution.
+• Protect API keys and apply provider restrictions.
+4.8 Delivery information
+ERNEXIA displays delivery arrangements supplied by sellers; it does not manage or guarantee fulfilment.
+• Delivery available, no delivery or pickup only.
+• Coverage by neighborhood, city, selected region or nationwide.
+• Optional delivery fee, free-delivery information and instructions.
+• Optional estimated delivery information.
+• Business-level defaults with listing-level overrides where necessary.
+• Customer filters for delivery availability.
+• Clear wording that final delivery terms are agreed directly with the seller.
+4.9 Direct contact
+• Generate WhatsApp click-to-chat links with a prefilled message.
+• Include product/service name and public listing URL in the message where applicable.
+• Provide clickable telephone links using tel: URLs.
+• Support optional website and social media links.
+• Track contact clicks for analytics without collecting private message content.
+• Validate and normalize telephone numbers using Cameroon as the default country context.
+Example WhatsApp message: “Hello, I found your business on ERNEXIA. I am interested in [listing name]. Please provide
+more information: [listing URL].”
+4.10 Customer accounts and engagement
+Browsing and searching remain public. Customer registration is optional and is required only for account-specific functions.
+• Customer profile and account settings.
+• Favorite products and businesses.
+• Following businesses.
+• Eligible reviews and seller responses.
+• Notifications and saved searches.
+• Reporting suspicious listings or businesses.
+• Account deletion request and privacy controls.
+4.11 Reviews, ratings and reports
+Reviews support a rating, written content, customer, business, submission date, moderation status and seller response. Users
+may report reviews or listings. Apply anti-spam controls and moderation. Clearly distinguish verified interactions from unverified
+submissions; never label a review as a verified purchase unless a reliable verification mechanism exists.
+Reports must support reasons such as fraud, misleading listing, incorrect price, inappropriate image, fake review,
+impersonation, copyright concern or other policy violation. Moderators must record the decision and relevant action.
+4.12 Seller dashboard
+• Overview of businesses, products, services, views, profile views, contact clicks and campaign status.
+• Business switcher for sellers managing multiple businesses.
+• Create, edit and manage business profiles and branches.
+• Create and manage products and services, including image uploads and pricing.
+ERNEXIA | Software Requirements Specification v1.0 Page 8
+• Configure availability and delivery information.
+• View listing moderation states and requested corrections.
+• Manage advertising packages, campaigns and payment submissions.
+• View analytics filtered by date, business and listing.
+• Respond to reviews and manage seller settings.
+4.13 Advertising system
+Advertising is the primary revenue-generating feature. Support featured products, featured businesses, homepage banners,
+sponsored search placements, category promotions and location-based promotions.
+4.13.1 Configurable packages
+Administrators configure package name, description, price in XAF, duration, placement, optional impression/click limits,
+eligibility rules and active status. Package pricing and durations must be database-driven.
+4.13.2 Campaign workflow
+1. Seller selects a business or eligible listing to promote.
+2. Seller chooses an advertising placement and package.
+3. Seller chooses a campaign duration or schedule where supported.
+4. System creates a campaign and records the quoted package terms.
+5. Seller submits payment details and optional proof.
+6. Finance manager verifies or rejects the payment.
+7. Advertising manager reviews and approves or rejects the campaign.
+8. Approved campaign becomes active at its scheduled start time.
+9. Campaign automatically completes, pauses or expires according to its configured lifecycle.
+Campaign status Description
+Draft Campaign being prepared.
+Pending payment Awaiting seller payment.
+Pending payment verification Payment submitted and awaiting finance review.
+Pending approval Payment verified; awaiting advertising approval.
+Approved Approved and awaiting schedule or activation.
+Scheduled Approved with a future start time.
+Active Currently serving advertisements.
+Paused Temporarily stopped by an authorized user.
+Completed Campaign period ended.
+Rejected Campaign or payment submission rejected.
+Cancelled Campaign cancelled under platform rules.
+Store a snapshot of package price and terms at purchase time so later package edits do not rewrite historical campaign
+agreements.
+4.13.3 Payment verification
+Initial advertising methods include MTN Mobile Money, Orange Money and bank transfer, with administrator-configurable
+alternatives. Proof of payment is not proof of successful settlement. Finance staff must verify the transaction and record
+verifier, timestamp, reference, amount, currency and decision. A campaign must never activate solely because a seller
+uploaded a receipt.
+ERNEXIA | Software Requirements Specification v1.0 Page 9
+4.13.4 Campaign analytics
+• Impressions and clicks.
+• Product, service and business-profile views attributable to the campaign.
+• WhatsApp and telephone contact clicks.
+• Campaign start/end time, spending and performance.
+• Clear separation of organic and paid activity.
+• Basic protections against obvious duplicate or automated event inflation.
+4.14 Notifications and email
+Provide in-app notifications and email notifications for relevant events, including onboarding submission, business verification
+decision, listing moderation, payment submission and verification, campaign approval/activation/completion, review receipt and
+important account-security events.
+EmailJS is the initial email integration preference. Integrate it securely and do not expose private credentials or privileged
+secrets in browser code. Keep email delivery behind a service abstraction so another provider can be adopted if reliability or
+security requirements demand it.
+4.15 Administration
+Provide dedicated administrative modules for users, sellers, businesses, locations, products, services, categories,
+subcategories, brands, advertising packages, campaigns, payments, reviews, reports, homepage content, banners,
+notifications, analytics, audit logs, roles, permissions and platform settings.
+Administrators must be able to add and edit categories, brands, geographical records, advertising prices, supported payment
+methods, homepage content and promotional material without a code change.
+5. USER EXPERIENCE AND BRAND REQUIREMENTS
+5.1 Brand
+Brand: ERNEXIA
+Tagline: Discover. Connect. Grow.
+Positioning: Cameroon’s Business & Product Discovery Network.
+5.2 Mandatory visual direction
+ERNEXIA must have a bright, premium, image-rich visual identity. White backgrounds are allowed for dashboards, forms
+and content surfaces, but the overall experience must not become a plain white template. Do not use dark colors as the
+dominant page background or create a predominantly dark interface.
+Token Value / guidance
+Corporate blue #1455B8
+Deep brand blue #103B7A (text and selected accents, not dominant backgrounds)
+Orange #FF8A00
+Light blue #EAF3FF
+White #FFFFFF
+Light neutral #F5F7FB
+Soft orange #FFF2E3
+Success #20A66B
+Error #D94848
+ERNEXIA | Software Requirements Specification v1.0 Page 10
+5.3 Image-first design
+• Use high-quality, clear and vibrant photography in hero sections, categories, featured listings, business covers and promotional
+banners.
+• Prefer authentic African and Cameroonian business environments where appropriate.
+• Use readable overlays or gradients on image backgrounds.
+• Avoid blurry, pixelated, excessively dark or poorly cropped images.
+• Use appropriate image aspect ratios, responsive image sizes, lazy loading and optimized delivery.
+• Use neutral or white surfaces where they improve readability, especially in dashboards and forms.
+5.4 Components and interaction
+• Large, attractive hero sections and a prominent search interface.
+• Rounded cards, controlled shadows, consistent spacing and clear hierarchy.
+• Professional sans-serif typography such as Inter or Manrope.
+• Consistent iconography and reusable design tokens.
+• Selective Framer Motion transitions; avoid excessive motion.
+• Accessible contrast, keyboard navigation, visible focus states and clear form errors.
+• Responsive layouts for desktop, laptop, tablet and mobile.
+5.5 Logo assets
+Prepare the approved logo in horizontal, compact, icon-only, favicon and PWA icon variants. Ensure legibility on light surfaces
+and photographic backgrounds. Use the official ERNEXIA blue/orange identity consistently.
+6. TECHNICAL ARCHITECTURE
+6.1 Recommended stack
+Layer Technology / purpose
+Application framework Next.js App Router
+UI React, TypeScript, Tailwind CSS, shadcn/ui, Lucide
+Motion Framer Motion selectively
+Database Neon PostgreSQL
+ORM and migrations Prisma
+Authentication Clerk; MFA for privileged roles
+File storage UploadThing
+Maps Google Maps Platform or interchangeable provider
+Forms and validation React Hook Form and Zod
+Analytics charts Recharts
+Email EmailJS through a secure service integration
+Hosting Vercel
+Client state React state; Zustand only where shared UI state justifies it
+Data synchronization Server data fetching; TanStack Query where useful
+ERNEXIA | Software Requirements Specification v1.0 Page 11
+6.2 Architectural principles
+• Use modular, maintainable application architecture.
+• Separate business logic from presentation components.
+• Use typed server-side services and consistent API contracts.
+• Validate all untrusted input on the server.
+• Enforce authorization and ownership on every protected operation.
+• Use transactions for multi-step financial and workflow changes.
+• Centralize error handling and logging.
+• Avoid unnecessary dependencies and duplicated business logic.
+• Keep external integrations behind service interfaces.
+6.3 Dynamic-data rule
+Business names, listings, prices, categories, locations, advertising packages, homepage promotions, seller information and
+platform-managed content must be database-driven. Static code may contain UI labels, navigation definitions, permission
+identifiers, enums, validation rules and fixed technical configuration. Administrators must be able to manage dynamic content
+without modifying source code.
+7. DATABASE REQUIREMENTS
+7.1 Logical entities
+Domain Suggested entities
+Identity UserProfile, CustomerProfile, SellerProfile, UserRole, Permission,
+RolePermission
+Business Business, BusinessManager, BusinessCategory, BusinessLocation,
+BusinessOpeningHour, BusinessSocialLink, BusinessVerification
+Geography Region, Division, Subdivision, City, Neighborhood, Address
+Products Category, Subcategory, Brand, Product, ProductImage,
+ProductAttribute, ProductAvailability, ProductDeliveryOption
+Services Service, ServiceImage, ServiceCategory, ServiceCoverageArea
+Advertising AdvertisingPackage, AdvertisingCampaign, AdvertisingPayment,
+AdvertisingPlacement, CampaignEvent
+Engagement Favorite, BusinessFollow, Review, ReviewResponse, Report,
+Notification, SavedSearch
+Analytics SearchEvent, ListingView, BusinessView, ContactEvent,
+AdvertisementImpression, AdvertisementClick
+Configuration PlatformSetting, HomepageSection, PromotionalBanner,
+PaymentMethod, ContentPage
+Governance AuditLog
+7.2 Relationship requirements
+• One seller can own multiple businesses.
+• One business can have multiple authorized managers.
+• One business can have multiple physical locations.
+• One business can publish multiple products and services.
+• A listing belongs to one business and may optionally reference a branch.
+ERNEXIA | Software Requirements Specification v1.0 Page 12
+• Online-only businesses may have no physical coordinates.
+• Advertising campaigns reference a seller-owned business or eligible listing.
+• Payments and campaign status changes must retain historical records.
+• Reviews, favorites and follows must reference valid customer and business/listing records.
+7.3 Data integrity and conventions
+• Use UUIDs or another consistent globally unique identifier strategy.
+• Use foreign keys and appropriate relational constraints.
+• Use precise decimal database types for monetary values; never floating point for money.
+• Store currency explicitly; XAF is the initial platform currency.
+• Store timestamps in UTC and display them in the user's appropriate local context.
+• Add createdAt and updatedAt fields to relevant entities.
+• Index frequently searched and joined fields.
+• Use soft deletion where historical integrity or auditability requires it.
+• Version all schema changes through Prisma migrations.
+• Do not duplicate Clerk credentials; store the Clerk user ID as an external identity reference.
+8. APPLICATION ROUTES
+8.1 Public
+/
+/discover
+/search
+/categories
+/categories/[slug]
+/services
+/services/[slug]
+/products/[slug]
+/businesses
+/businesses/[slug]
+/businesses/[slug]/locations
+/locations
+/locations/[slug]
+/advertise
+/about
+/contact
+/help
+/privacy
+/terms
+8.2 Authentication
+/sign-in
+/sign-up
+/forgot-password
+/verify-account
+ERNEXIA | Software Requirements Specification v1.0 Page 13
+8.3 Customer
+/account
+/account/profile
+/account/favorites
+/account/following
+/account/reviews
+/account/notifications
+/account/saved-searches
+/account/settings
+8.4 Seller
+/seller
+/seller/onboarding
+/seller/businesses
+/seller/businesses/new
+/seller/businesses/[id]
+/seller/businesses/[id]/edit
+/seller/products
+/seller/products/new
+/seller/products/[id]/edit
+/seller/services
+/seller/services/new
+/seller/services/[id]/edit
+/seller/locations
+/seller/advertisements
+/seller/campaigns
+/seller/campaigns/new
+/seller/payments
+/seller/analytics
+/seller/reviews
+/seller/settings
+8.5 Administration
+/admin
+/admin/users
+/admin/sellers
+/admin/businesses
+/admin/products
+/admin/services
+/admin/categories
+/admin/brands
+/admin/locations
+/admin/advertisements
+/admin/campaigns
+/admin/packages
+/admin/payments
+/admin/reviews
+/admin/reports
+/admin/content
+/admin/banners
+/admin/analytics
+/admin/audit-logs
+/admin/roles
+/admin/settings
+Route names are a recommended baseline and may be refined during implementation, but the required capabilities and
+access restrictions must remain.
+ERNEXIA | Software Requirements Specification v1.0 Page 14
+9. API AND BACKEND REQUIREMENTS
+Provide typed server-side services and/or route handlers for authentication synchronization, user profiles, seller management,
+businesses, locations, products, services, categories, brands, geography, search, favorites, follows, reviews, reports,
+advertising packages, campaigns, advertising payments, payment verification, notifications, analytics and administration.
+Every protected operation must validate input, authenticate the actor, verify role and ownership permissions, enforce
+business-data isolation, handle errors consistently and avoid returning sensitive fields. Use server actions or route handlers
+according to the use case; do not create duplicate endpoints without a clear need.
+10. PWA, SEO AND PERFORMANCE
+10.1 Progressive Web App
+• Valid web app manifest and correctly sized icons.
+• Service worker and installability on supported browsers.
+• Mobile-friendly navigation and offline fallback.
+• Cache appropriate static assets and carefully selected public content.
+• Do not represent cached prices or availability as live; communicate when dynamic data may be stale.
+• The responsive website must remain usable even where PWA installation is unsupported.
+10.2 Search engine optimization
+• SEO-friendly URLs and server-rendered public pages.
+• Dynamic page titles, descriptions and canonical URLs.
+• Open Graph and social-sharing metadata.
+• Sitemap and robots.txt.
+• Appropriate structured data for businesses and listings where valid.
+• Do not index private dashboards, account pages or administrative pages.
+10.3 Performance
+Initial target: important public pages should load in under three seconds under reasonable network conditions. This is a
+performance objective, not a guarantee for every device or network.
+• Responsive image sizing, modern formats and lazy loading.
+• Database indexes and efficient query patterns.
+• Pagination or controlled incremental loading.
+• Appropriate caching and server rendering.
+• Code splitting and optimized JavaScript bundles.
+• Avoid unnecessary full-table queries and excessive client-side fetching.
+11. SECURITY, PRIVACY AND COMPLIANCE
+• Secure authentication and session handling through the selected identity provider.
+• Mandatory MFA for privileged administrative roles.
+• Server-side role and ownership authorization.
+• Seller-to-seller data isolation.
+• Server-side validation and sanitization.
+• Rate limiting and abuse prevention.
+• Secure upload validation, file-type restrictions and file-size limits.
+ERNEXIA | Software Requirements Specification v1.0 Page 15
+• Protection against common web application vulnerabilities, including injection, cross-site scripting and cross-site request
+forgery where applicable.
+• Secure environment-variable and secret management.
+• Audit logs for sensitive administrative and financial actions.
+• Private handling of seller verification documents and payment evidence.
+• Data minimization, privacy notices, account deletion requests and retention policies.
+• Location access must be optional and consent-based.
+The implementation team must review applicable Cameroon data protection, consumer protection, advertising and electronic
+communications obligations before production launch. This SRS does not constitute legal advice.
+12. CAMEROON MARKET REQUIREMENTS
+• Country context: Cameroon.
+• Initial launch focus: Douala, Littoral Region.
+• Expansion scope: all 10 regions.
+• Currency: XAF / FCFA.
+• Initial interface language: English.
+• Telephone handling must support Cameroon numbers and international formatting.
+• WhatsApp contact must be supported.
+• Advertising payment methods initially include MTN Mobile Money, Orange Money and bank transfer.
+• Geographic data must be editable and must not be restricted to Douala.
+The architecture should not prevent future French-language support, but English is the required initial interface language.
+13. NON-FUNCTIONAL REQUIREMENTS
+Area Requirement
+Usability Simple discovery and seller workflows; public search without sign-in.
+Accessibility Target WCAG 2.2 AA practices, including keyboard access, contrast,
+labels and focus visibility.
+Performance Aim for under three seconds on key public pages under reasonable
+conditions.
+Scalability Support growth in businesses, listings, users, search traffic and
+regions.
+Reliability Use managed database backups, error monitoring and documented
+recovery procedures.
+Maintainability Modular architecture, typed code, migrations, reusable components
+and developer documentation.
+Compatibility Current major desktop and mobile browsers; responsive layouts.
+Security Server-side authorization, secure secrets, validation, auditability and
+least privilege.
+Localization readiness XAF currency and Cameroon geography; architecture should allow
+additional languages later.
+ERNEXIA | Software Requirements Specification v1.0 Page 16
+14. TESTING AND ACCEPTANCE CRITERIA
+14.1 Unit testing
+• Validation schemas and field constraints.
+• Price type and monetary rules.
+• Permission and ownership checks.
+• Publication and moderation transitions.
+• Advertising campaign state transitions.
+• Advertising payment verification rules.
+• Search filtering and geographical hierarchy.
+14.2 Integration testing
+• Authentication synchronization and profile creation.
+• Seller onboarding and multiple business ownership.
+• Business branch management.
+• Product and service publication.
+• Moderation and restriction workflows.
+• Advertising package selection and campaign creation.
+• Payment submission and finance verification.
+• Campaign approval and scheduling.
+• Favorites, follows, reviews, reports and notifications.
+• Analytics event recording and seller isolation.
+14.3 End-to-end acceptance scenarios
+Scenario A — Public customer discovery
+1. Open ERNEXIA without signing in.
+2. Search for a laptop.
+3. Filter results to Douala.
+4. Compare product listings and available prices.
+5. Open a business profile.
+6. View its physical location where applicable.
+7. Click the seller's WhatsApp contact.
+Expected: The visitor completes discovery and direct contact without creating an account.
+Scenario B — Seller onboarding
+1. Create a seller account.
+2. Complete onboarding.
+3. Create a business profile.
+4. Submit required verification information.
+5. View the business verification status.
+Expected: The business and verification workflow are recorded correctly.
+Scenario C — Multiple businesses
+1. Sign in as a seller.
+ERNEXIA | Software Requirements Specification v1.0 Page 17
+2. Create a first business.
+3. Create a second business.
+4. Switch between businesses.
+5. Create different listings under each business.
+Expected: One seller manages multiple independent businesses without data mixing.
+Scenario D — Product publication and moderation
+1. Create a product listing.
+2. Upload valid images.
+3. Select exact price or Price on Request.
+4. Publish the listing.
+5. Confirm that the listing is publicly discoverable, subject to policy checks.
+6. Confirm that moderation status is Pending Review.
+7. Open the moderation queue as an authorized moderator.
+8. Approve, flag, request changes or restrict the listing.
+Expected: Publication and moderation are distinct states, and moderator decisions are recorded.
+Scenario E — Service discovery
+1. Create a service listing as a seller.
+2. Set service category and coverage area.
+3. Choose a price type.
+4. Publish the service.
+5. Search for the service as a visitor.
+6. Open the associated business and contact it.
+Expected: Services are independently manageable and discoverable through public search.
+Scenario F — Delivery information
+1. Configure delivery coverage for a business or listing.
+2. Select supported cities, neighborhoods or regions.
+3. Add delivery fee or free-delivery information where applicable.
+4. Search with a delivery-availability filter.
+Expected: Customers see the seller-provided delivery terms and understand that final arrangements are made directly with
+the seller.
+Scenario G — Advertising payment and approval
+1. Seller selects an advertising package.
+2. Seller submits campaign details and payment information.
+3. Seller uploads payment evidence if required.
+4. Finance manager verifies or rejects the payment.
+5. Advertising manager approves or rejects the campaign.
+6. Approved campaign activates according to its schedule.
+7. Campaign events appear in analytics.
+Expected: A campaign cannot activate solely because payment evidence was uploaded; finance verification and campaign
+approval are enforced.
+ERNEXIA | Software Requirements Specification v1.0 Page 18
+Scenario H — Authorization and isolation
+1. Create two separate seller accounts.
+2. Create businesses under each account.
+3. Attempt to access the other seller's private business, listings and payment records.
+4. Attempt privileged administrative operations as an ordinary seller.
+Expected: Unauthorized access is denied on the server and recorded where appropriate.
+Scenario I — PWA and responsive experience
+1. Open ERNEXIA on a supported mobile browser.
+2. Verify responsive navigation and layouts.
+3. Install the PWA where supported.
+4. Load the offline fallback after disconnecting.
+5. Verify cached information is not falsely presented as current live stock or pricing.
+Expected: The application is usable on mobile and handles offline states honestly.
+15. DEVELOPMENT PHASES
+Phase Scope Completion outcome
+1. Foundation Repository, design system, database, Clerk,
+roles, environment configuration and
+deployment pipeline.
+Secure application foundation.
+2. Public discovery Homepage, categories, search, business
+pages, products, services and contact links.
+Visitors can discover and contact businesses.
+3. Seller platform Onboarding, multiple businesses, branches,
+product/service management and delivery
+settings.
+Sellers can manage their businesses.
+4. Geography Cameroon location hierarchy, maps, location
+filters and nearby discovery.
+Location-aware discovery works.
+5. Customer accounts Profiles, favorites, follows, reviews, reports
+and notifications.
+Optional customer engagement features
+work.
+6. Advertising Packages, campaigns, payment submissions,
+verification, approvals and analytics.
+Advertising revenue workflow works.
+7. Administration Management modules, moderation, roles,
+content, audit logs and reporting.
+Platform can be operated safely.
+8. Quality and launch Testing, performance, SEO, PWA, security
+review, backups and production deployment.
+Production-ready Douala launch.
+The development agent should complete and validate each phase before building dependent functionality. Do not substitute
+static mockups for working database-backed features.
+16. IMPLEMENTATION INSTRUCTIONS FOR THE AI
+DEVELOPMENT AGENT
+1. Inspect the existing repository before making changes. Preserve useful working code and report the current project structure.
+2. Create a concise implementation plan and identify dependencies, environment variables and external service setup
+requirements.
+3. Build the complete application, not just a landing-page prototype.
+4. Use the specified stack unless a documented compatibility issue requires a justified adjustment.
+ERNEXIA | Software Requirements Specification v1.0 Page 19
+5. Create the Prisma schema, migrations, indexes, relations and seed strategy.
+6. Use database-driven content for businesses, products, services, categories, geography, advertisements and homepage
+promotions.
+7. Implement real authentication, role-based access, seller ownership checks and administrator permissions.
+8. Build responsive, bright, image-rich interfaces consistent with ERNEXIA's blue/orange identity.
+9. Implement actual forms, CRUD operations, search, filters, map interactions and workflow transitions.
+10. Use realistic seed data for development only. Clearly distinguish seed/demo data from production records.
+11. Do not use fake buttons, non-functional dashboard metrics or hardcoded listings as substitutes for backend functionality.
+12. Add loading, empty, error, success and permission-denied states.
+13. Add tests for critical business rules and workflows.
+14. Run migrations, linting, type checking, tests and production build; fix errors before declaring completion.
+15. Document required environment variables and setup steps without committing secrets.
+16. Provide deployment instructions and a production-readiness checklist.
+17. Never claim an external integration is operational until its credentials, configuration and actual behavior have been tested.
+17. DEFINITION OF DONE
+ERNEXIA is considered ready for its initial production launch only when the following conditions are met:
+• Visitors can browse and search without an account.
+• Customers can optionally register and use account features.
+• Sellers can register and manage multiple businesses.
+• Physical, online-only, hybrid and service-provider business types are supported.
+• Businesses can publish products and services.
+• Exact prices and Price on Request both work correctly.
+• New listings can be published and flagged for subsequent moderation.
+• Moderators can review and restrict content.
+• Business branches and Cameroon geographical filters work.
+• Map and list discovery work for physical businesses.
+• Delivery information can be configured and displayed.
+• WhatsApp and telephone contact links work.
+• Advertising packages and prices are database-driven.
+• Advertising payment verification and campaign approval are enforced.
+• Seller, customer and administrator permissions are tested.
+• Critical workflows have automated tests.
+• The visual design follows the bright, image-rich ERNEXIA brand direction.
+• Responsive layouts and PWA behavior are tested.
+• SEO, privacy, security, performance and backup procedures are reviewed.
+• Production deployment and administrator documentation are complete.
+18. ASSUMPTIONS AND ITEMS TO CONFIGURE
+• The platform launches in English; French may be added later.
+• Douala is the first operational market, but nationwide data structures are included from the start.
+ERNEXIA | Software Requirements Specification v1.0 Page 20
+• Advertising payment verification is manual in the first release.
+• Map provider credentials, storage credentials, Clerk configuration and email credentials must be supplied by the project owner.
+• The exact Cameroon administrative geography dataset must be validated before production.
+• Advertising package prices, campaign policies, verification criteria and moderation policies must be configured by authorized
+administrators.
+• Legal notices, privacy terms, retention rules and business verification requirements must be reviewed before public launch.
+19. FINAL PRODUCT DEFINITION
+ERNEXIA IS NOT A CHECKOUT MARKETPLACE. IT IS A BUSINESS, PRODUCT AND SERVICE DISCOVERY
+NETWORK.
+ERNEXIA helps customers find what they need, discover businesses that provide it, understand where those businesses
+operate and contact them directly. It gives sellers a digital presence, listing management, geographical visibility and paid
+promotional opportunities. The platform earns revenue through advertising while product and service transactions remain
+directly between customers and sellers.
+ERNEXIA
+DISCOVER. CONNECT. GROW.
+Cameroon’s Business & Product Discovery Network

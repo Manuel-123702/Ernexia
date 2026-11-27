@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-blue: #1455B8;
+    --brand-blue-deep: #103B7A;
+    --brand-orange: #FF8A00;
+    --brand-blue-light: #EAF3FF;
+    --brand-neutral-light: #F5F7FB;
+    --brand-orange-soft: #FFF2E3;
+    --brand-success: #20A66B;
+    --brand-error: #D94848;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-mono-numbers {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
