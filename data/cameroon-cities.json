@@ -1,0 +1,296 @@
+[
+ {
+  "name": "Douala",
+  "region": "Littoral",
+  "division": "Wouri",
+  "isMajorHub": true
+ },
+ {
+  "name": "Edéa",
+  "region": "Littoral",
+  "division": "Sanaga-Maritime",
+  "isMajorHub": false
+ },
+ {
+  "name": "Nkongsamba",
+  "region": "Littoral",
+  "division": "Moungo",
+  "isMajorHub": false
+ },
+ {
+  "name": "Loum",
+  "region": "Littoral",
+  "division": "Moungo",
+  "isMajorHub": false
+ },
+ {
+  "name": "Manjo",
+  "region": "Littoral",
+  "division": "Moungo",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mbanga",
+  "region": "Littoral",
+  "division": "Moungo",
+  "isMajorHub": false
+ },
+ {
+  "name": "Yaoundé",
+  "region": "Centre",
+  "division": "Mfoundi",
+  "isMajorHub": true
+ },
+ {
+  "name": "Mbalmayo",
+  "region": "Centre",
+  "division": "Nyong-et-So",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bafia",
+  "region": "Centre",
+  "division": "Mbam-et-Inoubou",
+  "isMajorHub": false
+ },
+ {
+  "name": "Obala",
+  "region": "Centre",
+  "division": "Lekié",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mbandjock",
+  "region": "Centre",
+  "division": "Haute-Sanaga",
+  "isMajorHub": false
+ },
+ {
+  "name": "Nkoteng",
+  "region": "Centre",
+  "division": "Haute-Sanaga",
+  "isMajorHub": false
+ },
+ {
+  "name": "Akonolinga",
+  "region": "Centre",
+  "division": "Nyong-et-Mfoumou",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bafoussam",
+  "region": "Ouest",
+  "division": "Mifi",
+  "isMajorHub": true
+ },
+ {
+  "name": "Dschang",
+  "region": "Ouest",
+  "division": "Menoua",
+  "isMajorHub": false
+ },
+ {
+  "name": "Foumban",
+  "region": "Ouest",
+  "division": "Noun",
+  "isMajorHub": false
+ },
+ {
+  "name": "Foumbot",
+  "region": "Ouest",
+  "division": "Noun",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bafang",
+  "region": "Ouest",
+  "division": "Haut-Nkam",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bangangté",
+  "region": "Ouest",
+  "division": "Ndé",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mbouda",
+  "region": "Ouest",
+  "division": "Bamboutos",
+  "isMajorHub": false
+ },
+ {
+  "name": "Buea",
+  "region": "Sud-Ouest",
+  "division": "Fako",
+  "isMajorHub": true
+ },
+ {
+  "name": "Limbe",
+  "region": "Sud-Ouest",
+  "division": "Fako",
+  "isMajorHub": true
+ },
+ {
+  "name": "Kumba",
+  "region": "Sud-Ouest",
+  "division": "Meme",
+  "isMajorHub": false
+ },
+ {
+  "name": "Tiko",
+  "region": "Sud-Ouest",
+  "division": "Fako",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mutengene",
+  "region": "Sud-Ouest",
+  "division": "Fako",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mamfe",
+  "region": "Sud-Ouest",
+  "division": "Manyu",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bamenda",
+  "region": "Nord-Ouest",
+  "division": "Mezam",
+  "isMajorHub": true
+ },
+ {
+  "name": "Kumbo",
+  "region": "Nord-Ouest",
+  "division": "Bui",
+  "isMajorHub": false
+ },
+ {
+  "name": "Wum",
+  "region": "Nord-Ouest",
+  "division": "Menchum",
+  "isMajorHub": false
+ },
+ {
+  "name": "Ndop",
+  "region": "Nord-Ouest",
+  "division": "Ngo-Ketunjia",
+  "isMajorHub": false
+ },
+ {
+  "name": "Garoua",
+  "region": "Nord",
+  "division": "Bénoué",
+  "isMajorHub": true
+ },
+ {
+  "name": "Guider",
+  "region": "Nord",
+  "division": "Mayo-Louti",
+  "isMajorHub": false
+ },
+ {
+  "name": "Figuil",
+  "region": "Nord",
+  "division": "Mayo-Louti",
+  "isMajorHub": false
+ },
+ {
+  "name": "Maroua",
+  "region": "Extrême-Nord",
+  "division": "Diamaré",
+  "isMajorHub": true
+ },
+ {
+  "name": "Kousséri",
+  "region": "Extrême-Nord",
+  "division": "Logone-et-Chari",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mora",
+  "region": "Extrême-Nord",
+  "division": "Mayo-Sava",
+  "isMajorHub": false
+ },
+ {
+  "name": "Yagoua",
+  "region": "Extrême-Nord",
+  "division": "Mayo-Danay",
+  "isMajorHub": false
+ },
+ {
+  "name": "Mokolo",
+  "region": "Extrême-Nord",
+  "division": "Mayo-Tsanaga",
+  "isMajorHub": false
+ },
+ {
+  "name": "Ngaoundéré",
+  "region": "Adamaoua",
+  "division": "Vina",
+  "isMajorHub": true
+ },
+ {
+  "name": "Meiganga",
+  "region": "Adamaoua",
+  "division": "Mbéré",
+  "isMajorHub": false
+ },
+ {
+  "name": "Tibati",
+  "region": "Adamaoua",
+  "division": "Djerem",
+  "isMajorHub": false
+ },
+ {
+  "name": "Kribi",
+  "region": "Sud",
+  "division": "Océan",
+  "isMajorHub": true
+ },
+ {
+  "name": "Ebolowa",
+  "region": "Sud",
+  "division": "Mvila",
+  "isMajorHub": true
+ },
+ {
+  "name": "Sangmélima",
+  "region": "Sud",
+  "division": "Dja-et-Lobo",
+  "isMajorHub": false
+ },
+ {
+  "name": "Ambam",
+  "region": "Sud",
+  "division": "Vallée-du-Ntem",
+  "isMajorHub": false
+ },
+ {
+  "name": "Bertoua",
+  "region": "Est",
+  "division": "Lom-et-Djérem",
+  "isMajorHub": true
+ },
+ {
+  "name": "Batouri",
+  "region": "Est",
+  "division": "Kadey",
+  "isMajorHub": false
+ },
+ {
+  "name": "Abong-Mbang",
+  "region": "Est",
+  "division": "Haut-Nyong",
+  "isMajorHub": false
+ },
+ {
+  "name": "Yokadouma",
+  "region": "Est",
+  "division": "Boumba-et-Ngoko",
+  "isMajorHub": false
+ }
+]

@@ -1,0 +1,630 @@
+## car-sales-rental
+ - CFAO Mobility Cameroun | Douala | web
+ - Tractafric Motors Cameroun | Douala | web
+ - Mitcam SA | Douala | web
+ - SIFA Cameroun | Douala | web
+ - Beambuy Rentals | Yaoundé | web
+ - Candy junior Rides | Buea | tel
+ - Polycom Auto | Yaoundé | tel
+ - London complex | Mutengene
+ - SOULÉ transport | Foumbot
+ - EasyCars | Yaoundé | tel
+ - Iliassou Business Services | Yaoundé
+ - Groupe Genelcam | Yaoundé
+ - Kia Motors | Douala
+ - Kia Motors | Yaoundé
+ - Mitcam SA Nissan | Douala
+ - Djiyo Construction Tld | Yaoundé
+ - Peugeot, Citroën, Renault | Douala
+ - Kennyb automobile | Yaoundé
+ - Valco Oil | Douala
+ - Easyride | Yaoundé
+## auto-repair-parts
+ - CAMI Toyota | Douala | web
+ - Chimes Auto Benz | Yaoundé | tel
+ - DynaSet Garage | Limbe | tel
+ - Ets Adamaoua Garage | Ngaoundéré | tel
+ - Homme Courage | Garoua | tel
+ - Maltam Junction | Kousséri
+ - Gadget Automobile Inno | Yaoundé | tel
+ - Bajaj motorcycle | Kribi
+ - High quality automobile | Buea
+ - Ets Alhadji Issa | Ngaoundéré | tel
+ - Pwa Hidjo | Garoua | tel
+ - Tony shop Douala | Douala
+ - New World Automobile | Yaoundé | tel
+ - Docteur DE pneu | Kribi
+ - Cajettex | Buea
+ - Ets MALOUM ET FILS | Ngaoundéré | tel
+ - Garage Administratif De Garoua | Garoua
+ - Garage Mer | Douala
+ - Ellico Moto& Sthil | Kribi
+ - Alex Auto | Yaoundé | tel
+## electronics-appliances
+ - Global Telecommunications House | Yaoundé | web | tel
+ - Arno Technique Electricité | Douala | web | tel
+ - Hard-pro Bastos | Yaoundé | web | tel
+ - Nkwenti Smart Store | Bamenda | tel
+ - k Store Buea | Buea | tel
+ - Communication des Frères Fyn - Centre de Dubai | Mamfe | tel
+ - Lawrence Computer | Limbe | tel
+ - Hard-pro Kennedy | Yaoundé | web | tel
+ - Matgenie Agence du Sud | Ebolowa | tel
+ - Blueframes | Mutengene
+ - 5G Tech+ | Buea | tel
+ - Réseau Pierro | Mamfe | tel
+ - Été.Peter Electronics | Kribi
+ - Canal + | Foumban
+ - CanalSat | Bafoussam
+ - upOwa | Mbouda
+ - upOwa | Foumbot
+ - Kum John Repairs | Limbe | tel
+ - Ancien 3ème | Douala
+ - X-tigi mobile | Mutengene | tel
+## phones-accessories
+ - Docteure Apple | Douala | web | tel
+ - Kelia Phone Store | Yaoundé | tel
+ - Marchand neXttel Fundong | Wum
+ - MTN phone shop buea town | Buea
+ - MTN shop | Ndop
+ - Alino Phone Vente De Téléphones | Kribi
+ - Fini telecom | Limbe
+ - Nexttel West Office | Bafoussam
+ - Orange Office | Bangangté
+ - Partenaire Canal+ Fujifilm service | Maroua
+ - Tecno | Bamenda
+ - Tecno Vip Shop | Yaoundé | tel
+ - MTN | Dschang
+ - Nexttel | Ngaoundéré
+ - Nexttex | Obala
+ - Orange | Bertoua
+ - Orange | Edéa
+ - Tecno | Kousséri
+ - Super phone shop | Buea
+ - Ancien 3ieme | Douala
+## fashion-tailoring
+ - Erica Fashion | Yaoundé | web | tel
+ - Romis Douala | Douala | web | tel
+ - Mirablis Cosmetics | Yaoundé | web | tel
+ - Ets Amod | Ngaoundéré | tel
+ - Atelier Maintelec | Garoua | tel
+ - Le Future | Yaoundé | web
+ - LAKING Textiles | Bertoua
+ - Blake Garix | Douala | tel
+ - Deutsh fashion boutique | Buea
+ - RDPC Boutique des amazones | Kribi
+ - GLORIOUS shop ndop | Ndop
+ - Derico la classe | Limbe
+ - Dr. of Fashion | Bamenda
+ - Ets. Diouf | Ngaoundéré | tel
+ - Habib Couture | Garoua | tel
+ - Mm Boutik | Yaoundé | web
+ - Indépendant star boutique | Buea
+ - 1000 Habits (Vêtement Enfant 0 À 16ans) | Kribi
+ - E.E experts | Limbe
+ - Planète Couture | Garoua | tel
+## shoes-leather
+ - Tchokos SARL | Douala | web
+ - KLEDA | Yaoundé | web
+ - Idriss Shopping | Douala | web
+ - FEUJIO | Douala | web
+ - Bazel Square | Yaoundé | web
+ - Martin Shoes | Yaoundé | web | tel
+ - Essentialshopping Mix | Buea
+ - Shoe mater shoping city | Mutengene
+ - Anglo Shopping | Yaoundé | tel
+ - La Maison du Bottier | Douala
+ - Kel Mdrq | Yaoundé | tel
+ - Alo Shop | Yaoundé
+ - Arielle Fashion | Yaoundé
+ - Hosange Shopping | Yaoundé
+ - Kema Baby | Yaoundé
+ - Luna Shoes | Yaoundé
+ - Maître Atepic | Yaoundé
+ - Milan Expo | Yaoundé
+ - Peguy Shopping L'univers Des Sacs | Yaoundé
+ - Youm's Hand Made Bottier | Yaoundé
+## furniture-decor
+ - Batirama | Douala | web | tel
+ - Ko't Sud | Yaoundé | web | tel
+ - Emmanuel Decor | Ebolowa | tel
+ - Établissement Ameblement FrancKcoli | Kribi
+ - Artisana en Banbou | Mbalmayo
+ - Ets Lj Group | Yaoundé | tel
+ - Société ICE (MEUBLES) | Douala
+ - Affirmatif Décor | Yaoundé | tel
+ - La Caserne | Douala
+ - Amazing Grace Decor | Yaoundé | tel
+ - Ste ICE (Meubles) | Douala
+ - Aristo Decor | Yaoundé | tel
+ - Chez Kotto Luxe | Yaoundé | tel
+ - Christal Events | Yaoundé | tel
+ - Divine Deco | Yaoundé | tel
+ - Djami Decor | Yaoundé | tel
+ - Maguy Décor | Yaoundé | tel
+ - Mille Et Une Idées | Yaoundé | tel
+ - Morgan Deco | Yaoundé | tel
+ - Ntchiz Event | Yaoundé | tel
+## building-materials
+ - Ets Foudjiz-Services | Yaoundé | web | tel
+ - Bati Construction Sarl | Douala | web
+ - Groupe Arno | Yaoundé | web | tel
+ - R.W. King | Douala | web
+ - Victalu - Glass & Aluminum ENT | Limbe | tel
+ - Afrilux Marche | Yaoundé | web | tel
+ - Ets Calix-Cam | Edéa | tel
+ - Quincaillerie Asta & Frère | Ngaoundéré
+ - All roofing et accessoires ltd | Kribi
+ - Express construction | Buea
+ - Menuserie Catholic | Garoua
+ - Quincaillerie Bilone | Ebolowa
+ - Tosam construction | Mutengene
+ - Africam | Dschang
+ - Cogeni | Ngaoundéré
+ - CMI Cameroun | Kribi
+ - Ets Noumessi | Limbe
+ - Global construction | Buea
+ - Moulin a ecraser de Poussane | Garoua
+ - Victor Group | Douala | tel
+## supermarkets-groceries
+ - Fleur de Sel | Douala | web | tel
+ - Kenza Market 100% Bio | Yaoundé | web | tel
+ - Rapido Supermarket | Kumba | tel
+ - Boutique Sadou Holding SA | Maroua | tel
+ - Ets a. Nziko. Sarl | Ngaoundéré | tel
+ - Desmarc & Co. Ent | Bamenda | tel
+ - Épicerie Franel | Limbe | tel
+ - Afrilux Sa | Garoua
+ - Alpha provision gold store | Buea
+ - Leader Price Center | Kribi
+ - Supermarché Yatch Center | Bafoussam
+ - Benakuma local Market | Wum
+ - Kings shop | Ndop
+ - Spyropoulos SARL | Edéa
+ - Sunday Market | Tibati
+ - Village market | Mutengene
+ - Wat Market Donga Mantung | Kumbo
+ - Supermarché Le Bouquet F.P | Douala | tel
+ - Abattoir D'ebolowa | Ebolowa
+ - Alimentation du Ministère du Soya | Bertoua
+## restaurants-fast-food
+ - Le Premium | Yaoundé | web | tel
+ - L'Ovalie | Douala | web | tel
+ - Groupe PASSION SARL | Bafoussam | web | tel
+ - Hôtel Tara Plage | Kribi | web | tel
+ - BIT Restau | Buea | web | tel
+ - Jodi Bites | Yaoundé | web | tel
+ - Diet santé | Douala | web
+ - Karoka BBQ service | Yaoundé | web | tel
+ - Restaurant Al MANZIL | Maroua | tel
+ - Big Bite | Limbe | tel
+ - Au Plaisir du Goût | Kribi | web
+ - Friends Club Gastro | Dschang | tel
+ - Restaurant Au Village Chez Georges | Ebolowa | tel
+ - Café Restaurant Terminus | Ngaoundéré | tel
+ - Metropole Restaurant | Bamenda
+ - Propz Bistro Buea | Buea | tel
+ - Tourne dos | Bafang
+ - Le Baron | Yaoundé | web | tel
+ - Aliments Précieux | Mamfe
+ - Café Royal Plus | Foumban
+## cafes-bakeries
+ - Zuoix Cyber Cafe | Limbe | web | tel
+ - Santa Lucia | Yaoundé | web | tel
+ - Maison Toko | Bafang | tel
+ - Boulangerie du Rail | Douala | tel
+ - Boulangerie Liza | Garoua | tel
+ - Boulangerie Cyam | Ngaoundéré | tel
+ - Boulangerie le peuple | Bafoussam
+ - Boulangerie Patisserie Djoteng | Bangangté | tel
+ - Sans Rival Tchoffo Sarl | Ebolowa | tel
+ - Mr Baker | Bamenda
+ - Baba Boutou | Maroua
+ - Boulangerie Njeiforbi Camper Street | Buea
+ - Boulangerie BBM | Nkongsamba
+ - Dépôt Crystal | Obala
+ - Diva Est | Bertoua
+ - Moulin a ecraser de Babanguel I | Figuil
+ - Ngodi la Source | Manjo
+ - Njeiforbi supermaket | Tiko
+ - Mr Popeyes pastry | Yaoundé | tel
+ - Fouka-Fouka | Edéa
+## hotels-stays
+ - Blue Empire Hotel | Buea | web | tel
+ - Hotel Blue Pearl | Bamenda | web | tel
+ - Bagofit Sun City | Abong-Mbang | web | tel
+ - Hilton Yaoundé | Yaoundé | web | tel
+ - Hôtel Krystal Palace | Douala | web | tel
+ - Hôtel La Casa Germania | Kribi | web | tel
+ - PALM Springs Bed and Breakfast | Limbe | web | tel
+ - Oveng Lodge | Mbalmayo | web | tel
+ - Hôtel La Falaise Bonapriso | Douala | web | tel
+ - Le Logis | Yaoundé | web | tel
+ - Toilcam | Buea | web | tel
+ - La Villa Luciole | Nkongsamba | web
+ - Marcsons Hotels And Resorts | Limbe | web
+ - Mawa Hotel | Bamenda | web
+ - Hotel Sun City | Bertoua | tel
+ - Mbah's Residence | Yaoundé | web | tel
+ - Résidence Vinelly | Douala | web | tel
+ - Maison Alhadji Wali Ngoura | Ngaoundéré | tel
+ - Metchidji's Residence | Kumba | tel
+ - Hotel Baken | Garoua | tel
+## pharmacies
+ - Pharmacie Bleue | Yaoundé | tel
+ - Pharmacie de Bonapriso | Douala | tel
+ - Pharmacie Jade | Garoua | tel
+ - Pharmacie Coop Univers | Ngaoundéré | tel
+ - Pharmacie La Destinée | Ebolowa | tel
+ - Pharmacie Mokolo | Bertoua | tel
+ - Phamacie Bayard | Yaoundé | tel
+ - Grande pharmacie Lah | Dschang
+ - Pharmacie Al Cnar | Kousséri
+ - Amazing Pharmacy | Buea
+ - Fako Atlantic Pharmacy | Limbe
+ - Nouvelle Pharmacie du Bénin | Bafoussam
+ - Pharmacie de l'atlantique | Kribi
+ - Faith pharmacy | Ndop
+ - Faith standard pharmacy | Tiko
+ - Friveralin pharmacy | Mutengene
+ - Pharmacie Ambre | Edéa
+ - Pharmacie Banka | Bafang
+ - Pharmacie De L'espoir | Bangangté
+ - Pharmacie de l'Hôpital de District d'Okola | Obala
+## beauty-cosmetics
+ - L'Ongle Parfait | Douala | web | tel
+ - Niki Heat Beauty Studio | Douala | web | tel
+ - Abdul Design | Limbe | tel
+ - Beauté et bien-être au naturel | Yaoundé | tel
+ - Her Beauty By Mea | Buea | tel
+ - Keys Beauty | Ebolowa | tel
+ - Concious Generation | Yaoundé | tel
+ - Ets emelos cosmetics parfurmerie | Kribi
+ - Rosen Coiffure | Ebolowa | tel
+ - la Petite Cabine Privée | Yaoundé | tel
+ - Alvana beauty center | Buea
+ - Herasence glow beauty shop | Limbe
+ - Institut de beauté américaine fashion | Kribi
+ - Florence Sublime | Douala | tel
+ - Vernon Beauty | Ebolowa | tel
+ - Américan model cosmetics shop | Buea
+ - Institut de beaute corps | Kribi
+ - Miss Yu | Yaoundé | tel
+ - God's Time | Limbe
+ - layette SANTA CLARA | Douala | tel
+## hair-barbering
+ - Salma Métissage | Yaoundé | web | tel
+ - VAL CLASSIC Barbershop | Buea | tel
+ - Yak Style Services 237 | Maroua | tel
+ - Salon Coiffure 7 Etoiles Vip | Ngaoundéré | tel
+ - Bristanna Beauty | Garoua | tel
+ - Laurelle Beauty Hair | Douala | tel
+ - Chic Fashion | Ebolowa | tel
+ - Luxury Parlor | Yaoundé | tel
+ - Usman Barber Shop | Kumba
+ - Evincia glam's Institut | Kribi
+ - Best Brothers' Fashion | Limbe
+ - Barbershop / Charging location | Tibati
+ - Soins et Esthetiques | Tiko
+ - Salon Patou | Ngaoundéré | tel
+ - Champion Coiffure | Garoua | tel
+ - Étais Chris | Ebolowa | tel
+ - Mardoms Coiffure | Maroua
+ - Fally fashion | Yaoundé | tel
+ - Ada coiffure | Kribi
+ - Berthe coiffure | Douala
+## it-computer-services
+ - Cyber La Cachette. (Située près Afriland first bank) | Nkongsamba | web | tel
+ - jr Computer Sarl | Douala | web | tel
+ - AKC Solutions | Yaoundé | web
+ - Multi-services SARL | Douala | web | tel
+ - Creative Infiny | Buea | tel
+ - Habeuk | Yaoundé | web
+ - i-électronique | Maroua | tel
+ - Cameroun Services et Fournitures | Ngaoundéré | tel
+ - Carrefour Logistique sa | Kribi
+ - Hicm Ict Center | Bamenda
+ - Intersoft Coorporation | Dschang
+ - Comitis Informatique | Garoua
+ - Loum pas chèr | Loum
+ - Citynet.com | Tiko
+ - Copitech Services | Ngaoundéré | tel
+ - Guinness Cameroun | Buea
+ - Allo PC | Maroua
+ - Mahateu Technologie Sarl | Yaoundé | tel
+ - Colombe informatique et services | Kribi
+ - UBa IT Center | Bamenda
+## printing-branding
+ - Dexxys Cameroun | Yaoundé | web | tel
+ - Heric arts imprimerie | Yaoundé | web | tel
+ - Double T | Yaoundé | web | tel
+ - Nolicorp | Buea
+ - Imprimerie Light Print | Ngaoundéré | tel
+ - Luther Express | Garoua | tel
+ - Ets sbw secretariat bureautique | Kribi
+ - Imprimerie catholique | Bafoussam
+ - Imprimerie KST Sarl | Douala
+ - Printing house | Mutengene
+ - Imp Les Edit Rousseaux | Ngaoundéré | tel
+ - Ets La Mercuriale | Garoua
+ - Ets.ENA Secretariat | Kribi
+ - Imprimerie nationale annexe de buea | Buea
+ - Corlorix | Yaoundé | web
+ - Jap Service | Douala
+ - Imprimeri Ingramma | Ngaoundéré | tel
+ - Fortitude Technologie | Garoua
+ - Informatique Secretaria | Kribi
+ - Master Graphics | Ngaoundéré | tel
+## travel-agencies
+ - Jema Travel | Limbe | web | tel
+ - Men Travel | Yaoundé | web | tel
+ - RwandAir | Douala | web
+ - B.A.G. Travel | Yaoundé | web | tel
+ - Kenya airways | Douala | web
+ - Agence Mondial Express - Motel | Bamenda
+ - World Travel Business And Tourism Agencye | Yaoundé | web
+ - Woyla voyage | Maroua
+ - Avenir voyages | Dschang
+ - Saint Nde Airlines | Bangangté
+ - Touristique Express Meiganga | Meiganga
+ - Alliance Voyage Plus | Garoua
+ - Automatic travel tourism | Buea
+ - Général voyages (Bafoussam - Dschang, Bafoussam - Mbouda) | Bafoussam
+ - Aliance Voyage | Ngaoundéré
+ - Buca Voyage | Ebolowa
+ - Danay Express | Kousséri
+ - Modial voyage | Mutengene
+ - Jonction 2 | Mora
+ - Ozana Express | Edéa
+## banks-microfinance
+ - Societe Nationale D'investissement Du Cameroun | Yaoundé | web | tel
+ - CCA Akwa | Douala | web | tel
+ - Afriland first bank | Yaoundé | web | tel
+ - Afriland First Bank | Kribi | web
+ - Société Générale Cameroun Bali | Douala | web | tel
+ - UBC | Yaoundé | web | tel
+ - BICEC Akwa | Douala | web | tel
+ - Express Center | Limbe | tel
+ - Express Union FINANCE S.A | Ngaoundéré | tel
+ - UBA Bank | Garoua
+ - Afriland First Bank | Foumbot
+ - cca | Maroua | tel
+ - SCB Cameroun | Bafoussam
+ - Banque Internationale du Cameroun pour l'Épargne et le Crédit | Mamfe
+ - CECEC loum | Loum
+ - Afriland First Bank | Bamenda
+ - Banque Atlantique | Buea
+ - Afriland First Bank | Mbouda
+ - Afriland First Bank | Ebolowa
+ - Banque Atlantique | Bertoua
+## insurance
+ - Cnps | Ebolowa | web
+ - Mutuelle Pro Assurances, Automobile | Yaoundé | web
+ - AREA SOLEIL agence generale | Ngaoundéré | tel
+ - Les Mutuelles | Kribi | tel
+ - AXA Assurances | Douala
+ - Beneficial Général Insurance S.a | Yaoundé | tel
+ - Best insurance Co Ltd | Buea
+ - Samaritan Assurance | Limbe
+ - Nsia insurance | Mutengene
+ - Garantie Mutuelle Des Cadres Agent General | Garoua
+ - Assurance Generale du Cameroun | Ngaoundéré | tel
+ - Zenithe Assurance | Ebolowa | tel
+ - Euro Assur Cameroun | Yaoundé | tel
+ - Activa assurance | Kribi
+ - NSIA assurance | Douala
+ - Garantie Mutuelle Des Cadres Bureau Garoua Algelo | Garoua
+ - Nsia Assurances | Buea
+ - Assurance Professionnelle | Ngaoundéré | tel
+ - Aminsur S.A | Kribi
+ - Prudencia Sarl | Douala
+## clinics-hospitals
+ - GT labo | Yaoundé | web | tel
+ - Polyclinique Idimed | Douala | web | tel
+ - Serenity Medical Center | Yaoundé | web | tel
+ - Plateforme de Diagnostic Médical de Douala | Douala | web
+ - Makarios eye | Limbe | tel
+ - Cabinet Médical Lion KING Sarl | Ebolowa | tel
+ - Clinique islamique de l'Adamaoua | Ngaoundéré | tel
+ - Hopital de District de Foumban | Foumban
+ - Hôpital de District | Foumbot
+ - Nyasoso Presbyterian Hospital | Loum
+ - Centre Médical Lamat Centre Cadio Vasculaire | Yaoundé | web
+ - Integrated Health Center | Kumba
+ - Bebeta Memorial Community Clinic Bokoai | Buea
+ - Centre Médical D'arrondissement De Lainde | Garoua
+ - Clinique de L'ocean | Kribi
+ - School's Hospital | Bamenda
+ - Bamunka Health Centre | Ndop
+ - Centre médical autonome d'Endom | Akonolinga
+ - Clinique du Sahel | Maroua
+ - Clinique La Life | Bangangté
+## schools-training
+ - École Internationale le Flamboyant | Yaoundé | web | tel
+ - Brite Academy International | Buea | web | tel
+ - Kazek Tech | Limbe | web | tel
+ - MTC Language Institute | Yaoundé | web | tel
+ - Institut Universitaire Maaron | Douala | web
+ - Sims&conseil Associés | Ebolowa | web
+ - TechnoPark | Bangangté | web
+ - Centre linguistique Dialog Haus | Yaoundé | web | tel
+ - Groupe Scolaire Bilingue "la Moisson" | Mbalmayo | tel
+ - Centre Technique De Garoua | Garoua | tel
+ - Groupe scllaire bilingue les talents | Kribi | tel
+ - Boneck Primary School | Bafia
+ - Government Primary School Diongo | Kumba
+ - Ex fide fiducia | Obala | tel
+ - Rainbow Bilingual College (RAIBICOL) | Dschang | tel
+ - Abou Dawoud | Maroua
+ - Collège Islamique | Ngaoundéré
+ - École Catholique | Wum
+ - École Public de Jilve | Mora
+ - Expertise & Conseils En Assurance (exca) | Yaoundé | web | tel
+## construction-trades
+ - Design Meuble International | Yaoundé | web
+ - Sylvesta Menuiserie | Garoua | tel
+ - Ets Telesfor | Ngaoundéré | tel
+ - Bonamoumé | Douala
+ - Ladar menuiserie | Kribi
+ - Cabinet Carenave sarl- conseil en propriété industrielle | Yaoundé | tel
+ - Ameublement la Vina | Ngaoundéré | tel
+ - Abass Menuiserie | Garoua
+ - Menuiserie Et Exposition | Kribi
+ - Ets Fidele Bois | Yaoundé | tel
+ - Arnold Decor | Ngaoundéré | tel
+ - Abdoulaye Menuiserie | Garoua
+ - Menuiserie la confiance | Kribi
+ - Groupe Sotac-direction generale | Yaoundé | tel
+ - Bachirou Goni | Ngaoundéré | tel
+ - Gic Atelier De Menuiserie | Garoua
+ - Menuiserie metalique chez rodrigue | Kribi
+ - Cap Deco | Yaoundé | tel
+ - Nana Guy | Ngaoundéré | tel
+ - Ousman Madi Menuiserie | Garoua
+## laundry-cleaning
+ - Amélie La Grâce Pressing | Yaoundé | tel
+ - KS Laundry | Buea | tel
+ - Anour Pressing | Ngaoundéré | tel
+ - Élégancia Pressing | Ebolowa | tel
+ - TOP Pressing | Maroua | tel
+ - Référence Pressing | Douala
+ - Elegance Pressing | Yaoundé | tel
+ - Africa Pressing | Garoua
+ - Confort express pressing | Kribi
+ - Elégance Pressing | Bertoua
+ - Barka pressing | Ngaoundéré | tel
+ - Misfest Pressing | Ebolowa | tel
+ - Sa Majesté Pressing | Yaoundé | tel
+ - Android Pressing | Garoua
+ - Bling Pressing | Douala
+ - Classic pressing | Buea
+ - Divine pressing | Kribi
+ - Elegance Pressing | Ngaoundéré | tel
+ - Pressing Elegancia | Ebolowa | tel
+ - Chari Pressing | Garoua
+## farm-supplies
+ - JACO SA | Yaoundé | web | tel
+ - Sougo Africa | Yaoundé | web
+ - Agro Services SARL | Douala | web
+ - Semagri | Douala | web
+ - CAFCOOP | Yaoundé | web | tel
+ - Agro SARL Global | Douala | web
+ - JOGOO Cameroon | Yaoundé | web
+ - Cadyst Group | Douala | web
+ - SMPC | Dschang | web | tel
+ - HolFarcam | Douala | web | tel
+ - Spc distributeur d'oeufs | Kribi
+ - City of Ubuntu | Bangangté
+ - Ferme-École Agro-écologique de Lablé-Bafia | Bafia
+ - John Holt | Ebolowa
+ - Belgocam S.a | Yaoundé | tel
+ - Provenderie Le Progrès | Yaoundé | tel
+ - Provenderie Belgocam | Yaoundé
+ - Provenderie Habel | Yaoundé
+ - Provenderie La Référence | Yaoundé
+ - Spc | Yaoundé
+## solar-electrical
+ - ENSKY Solar | Douala | web
+ - 2S Solar | Douala | web
+ - EMS Solar Power | Douala | web | tel
+ - Canopy | Yaoundé | web | tel
+ - 2elt Ltd | Yaoundé | tel
+ - Ets Chriscam | Yaoundé | tel
+ - Andy &filsfils Eclairage | Yaoundé | tel
+ - New Look Éclairage | Yaoundé | tel
+ - Original Éclairage | Yaoundé | tel
+ - Ctma | Yaoundé
+ - Basic Electronic Center | Yaoundé
+ - Ets Jessy Light Technologie | Yaoundé
+ - Ets New Tech Electricite | Yaoundé
+ - Ets. Modern House | Yaoundé
+ - Huberlo Electrical Services | Yaoundé
+ - Jimmy Électricité Auto | Yaoundé
+ - Simaf Technologie | Yaoundé
+ - Ariane T | Yaoundé
+ - Edmond Eclairage | Yaoundé
+ - Mego Éclairage | Yaoundé
+## medical-supplies-optics
+ - Niss Optique Médical | Yaoundé | web | tel
+ - Tchaya Optic 2000 Sarl | Ebolowa | tel
+ - Delux Optic Medical | Limbe | tel
+ - Médina optics | Douala
+ - Maison Optique | Yaoundé | tel
+ - Boutique Tiens | Garoua
+ - OSF | Kousséri
+ - Eye And Health Councelling Sarl | Yaoundé | tel
+ - Caphavet Sarl | Garoua
+ - Genny drug | Limbe
+ - Dja Bonga INOUA Optique | Garoua
+ - Christ Lunetterie Optique Sarl | Yaoundé | tel
+ - Geochim.sarl | Garoua
+ - Espace Lunetterie Optique Sarl | Yaoundé | tel
+ - Sante 2000 Plus | Garoua
+ - M. J. Optique | Yaoundé | tel
+ - Sat Pharma | Garoua
+ - Etic Medical | Yaoundé | tel
+ - Optical Design | Yaoundé | tel
+ - Planet Optic | Yaoundé | tel
+## books-stationery
+ - Maison du Livre et de la Presse | Yaoundé | tel
+ - Boulangerie Dema | Douala
+ - Sokami sarl | Yaoundé | tel
+ - Librairie Papeterie Kemjo | Kribi
+ - EELC Librairie | Ngaoundéré
+ - Fabrique de parpon | Buea
+ - Linjiila | Garoua
+ - Presbook | Bamenda
+ - Procure | Obala
+ - Librairie Cosmopen | Yaoundé | tel
+ - Cambridge Librairie | Douala
+ - Librairie Papiterie Martial Lipamar | Kribi
+ - Librairie Chrétienne Ztf | Douala
+ - Bourse Des Livres | Kribi
+ - AS Anatole Services Print | Yaoundé | tel
+ - Bureau Vallée | Douala
+ - Liparo | Kribi
+ - Christ Business Services | Yaoundé | tel
+ - Christian bookstore/full gospel mission church | Douala
+ - Christ Print Services | Yaoundé | tel
+## pets-veterinary
+ - Cabinet Vétérinaire de la Persévérance | Yaoundé | tel
+ - Centre veterinaire de la cote | Kribi | tel
+ - Cabinet Vétérinaire Du sUD | Ebolowa | tel
+ - Minepia Clinique Vétérinaire | Douala
+ - Sep Vet Septentrion Veterinaire Sarl | Garoua
+ - Cabinets Spécialisés | Tiko
+ - Ste Naap Cam Sarl | Yaoundé | tel
+ - Gic Buangsa Mpbeh | Kribi
+ - Vetafric | Garoua
+ - Ets Baden Provenderie | Yaoundé
+ - Vetpharma Sarl | Yaoundé
+ - Cabinet Vétérinaire d’Ahala | Yaoundé
+ - Gic L'amitié | Yaoundé
+ - K Emma | Yaoundé
+ - La Voix Des Éleveurs | Yaoundé
+ - Provende Du Pont | Yaoundé
+ - Provenderie Bonne Chaire | Yaoundé
+ - Provenderie Stam & Fils | Yaoundé
+ - Spc Du Carrefour Éleveur | Yaoundé
+ - Animalerie | Yaoundé
+## bars-nightlife
+ - Chez Pa jean | Tibati | web | tel
+ - Click Plus | Yaoundé | web | tel
+ - Egham recreational bar | Bamenda | web
+ - Oasis Bar | Maroua | tel
+ - Awesome Bar | Tiko | tel
+ - ETS Qualite | Ngaoundéré | tel
+ - Olu-Ola Drinking Spot | Limbe | tel
+ - Force Tranquille | Douala
+ - Miel Du Lac | Ebolowa | tel
+ - Banga School Snack Bar | Kumba
+ - Hévéa-Cafe | Kribi
+ - christine | Bafang
+ - Alakino Lounge Des Voyageurs | Yaoundé | tel
+ - Bar qatar center | Garoua
+ - Rock n roll wine shop | Buea
+ - Complexe l'Himalaya | Bafoussam
+ - Belle étoile | Bertoua
+ - Complexe CHANTOU | Mbalmayo
+ - Complexe les Hommes d'Honneur | Obala
+ - Dynamique Bar | Foumbot

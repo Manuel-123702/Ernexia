@@ -1,0 +1,84 @@
+{
+  "name": "ERNEXIA — Discover. Connect. Grow.",
+  "short_name": "ERNEXIA",
+  "description": "Cameroon's business, product and service discovery network with direct WhatsApp contact. Nationwide from day one.",
+  "lang": "en",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "theme_color": "#04060f",
+  "categories": [
+    "business",
+    "shopping",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Explore the directory",
+      "short_name": "Explore",
+      "description": "Search businesses, products and services across Cameroon.",
+      "url": "/explore",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Seller console",
+      "short_name": "Console",
+      "description": "Manage your businesses, listings, analytics and plan.",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Plans & pricing",
+      "short_name": "Plans",
+      "description": "Compare ERNEXIA seller plans and capacity.",
+      "url": "/pricing",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
